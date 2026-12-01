@@ -1,0 +1,19 @@
+{
+  "name": "frame-study-starter",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio index.jsx",
+    "inspect": "remotion compositions index.jsx",
+    "still": "remotion still index.jsx FrameStudy",
+    "render": "remotion render index.jsx FrameStudy",
+    "captions": "node prepare-overlay.mjs"
+  },
+  "dependencies": {
+    "@remotion/captions": "4.0.544",
+    "@remotion/cli": "4.0.544",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "remotion": "4.0.544"
+  }
+}
